@@ -1,0 +1,99 @@
+table,column,description,rows,filled,fill_rate_pct
+municipality_vacancy_joined.csv,area_code,5-digit standard area code (MIC). Join key across tables.,1037,1037,100.0
+municipality_vacancy_joined.csv,prefecture_code,2-digit prefecture code.,1037,1037,100.0
+municipality_vacancy_joined.csv,prefecture_name_en,Prefecture name in English.,1037,1037,100.0
+municipality_vacancy_joined.csv,prefecture_name_ja,Prefecture name in Japanese (source).,1037,1037,100.0
+municipality_vacancy_joined.csv,area_name_ja,Area name in Japanese (source).,1037,1037,100.0
+municipality_vacancy_joined.csv,area_name_en,"Area name in English (official 2018 Housing Survey table; 2 romanized supplements, see area_name_en_source).",1037,1037,100.0
+municipality_vacancy_joined.csv,area_name_en_source,official_2018_table or romanized_supplement.,1037,1037,100.0
+municipality_vacancy_joined.csv,area_level,designated_city_or_tokyo_special_wards / city / town_village_pop_ge_15000 / ward / prefecture / national.,1037,1037,100.0
+municipality_vacancy_joined.csv,dwellings_total_2023,"Total dwellings, 2023 Housing and Land Survey (estimate, rounded to 10; designated cities to 100).",1037,1037,100.0
+municipality_vacancy_joined.csv,vacant_dwellings_2023,"Vacant dwellings (akiya), 2023.",1037,1037,100.0
+municipality_vacancy_joined.csv,vacancy_rate_pct_2023,"vacant_dwellings_2023 / dwellings_total_2023 x 100, computed by us.",1037,1037,100.0
+municipality_vacancy_joined.csv,vacant_other_no_use_2023,"Vacant dwellings excluding for-rent, for-sale and second homes (the 'other' category).",1037,1037,100.0
+municipality_vacancy_joined.csv,vacant_for_rent_2023,"Vacant dwellings offered for rent. Empty = not applicable in source ('-'), see not_applicable_fields.",1037,1035,99.81
+municipality_vacancy_joined.csv,vacant_for_sale_2023,Vacant dwellings offered for sale. Empty = not applicable in source.,1037,985,94.99
+municipality_vacancy_joined.csv,vacant_second_home_2023,Second homes / occasional-use dwellings. Empty = not applicable in source.,1037,946,91.22
+municipality_vacancy_joined.csv,vacant_dilapidated_2023,Vacant dwellings assessed dilapidated or damaged (table 34-2).,1037,1034,99.71
+municipality_vacancy_joined.csv,dilapidated_share_of_vacant_pct,"vacant_dilapidated_2023 / vacant_dwellings_2023 x 100, computed by us.",1037,1034,99.71
+municipality_vacancy_joined.csv,vacant_detached_house_2023,Vacant detached houses (table 34-2).,1037,1037,100.0
+municipality_vacancy_joined.csv,vacant_dwellings_2018,"Vacant dwellings, 2018 Housing and Land Survey, same area code.",1037,1035,99.81
+municipality_vacancy_joined.csv,vacant_change_2018_to_2023,"vacant_dwellings_2023 - vacant_dwellings_2018, computed by us. Area boundaries as published each year.",1037,1035,99.81
+municipality_vacancy_joined.csv,not_applicable_fields,"Semicolon list of fields that were '-' (not applicable) in the source; those fields are empty, never zero-filled.",1037,129,12.44
+municipality_vacancy_joined.csv,michinoeki_station_count,"Michi-no-Eki roadside stations located in this area (MLIT list, joined by municipality code).",1037,1037,100.0
+municipality_vacancy_joined.csv,michinoeki_station_names_ja,"Station names in Japanese, semicolon-separated.",1037,498,48.02
+municipality_vacancy_joined.csv,pref_closed_schools_total_fy2004_2023,Schools closed FY2004-FY2023 in this prefecture (MEXT). PREFECTURE grain only - repeated on each municipality row.,1037,1037,100.0
+municipality_vacancy_joined.csv,pref_closed_schools_elementary,Of which elementary schools (prefecture grain).,1037,1037,100.0
+municipality_vacancy_joined.csv,pref_closed_schools_middle,Of which middle schools (prefecture grain).,1037,1037,100.0
+municipality_vacancy_joined.csv,pref_closed_schools_high_and_others,Of which high schools and others (prefecture grain).,1037,1037,100.0
+ward_vacancy.csv,area_code,5-digit standard area code (MIC). Join key across tables.,198,198,100.0
+ward_vacancy.csv,prefecture_code,2-digit prefecture code.,198,198,100.0
+ward_vacancy.csv,prefecture_name_en,Prefecture name in English.,198,198,100.0
+ward_vacancy.csv,prefecture_name_ja,Prefecture name in Japanese (source).,198,198,100.0
+ward_vacancy.csv,area_name_ja,Area name in Japanese (source).,198,198,100.0
+ward_vacancy.csv,area_name_en,"Area name in English (official 2018 Housing Survey table; 2 romanized supplements, see area_name_en_source).",198,198,100.0
+ward_vacancy.csv,area_name_en_source,official_2018_table or romanized_supplement.,198,198,100.0
+ward_vacancy.csv,area_level,designated_city_or_tokyo_special_wards / city / town_village_pop_ge_15000 / ward / prefecture / national.,198,198,100.0
+ward_vacancy.csv,dwellings_total_2023,"Total dwellings, 2023 Housing and Land Survey (estimate, rounded to 10; designated cities to 100).",198,198,100.0
+ward_vacancy.csv,vacant_dwellings_2023,"Vacant dwellings (akiya), 2023.",198,198,100.0
+ward_vacancy.csv,vacancy_rate_pct_2023,"vacant_dwellings_2023 / dwellings_total_2023 x 100, computed by us.",198,198,100.0
+ward_vacancy.csv,vacant_other_no_use_2023,"Vacant dwellings excluding for-rent, for-sale and second homes (the 'other' category).",198,198,100.0
+ward_vacancy.csv,vacant_for_rent_2023,"Vacant dwellings offered for rent. Empty = not applicable in source ('-'), see not_applicable_fields.",198,198,100.0
+ward_vacancy.csv,vacant_for_sale_2023,Vacant dwellings offered for sale. Empty = not applicable in source.,198,198,100.0
+ward_vacancy.csv,vacant_second_home_2023,Second homes / occasional-use dwellings. Empty = not applicable in source.,198,184,92.93
+ward_vacancy.csv,vacant_dilapidated_2023,Vacant dwellings assessed dilapidated or damaged (table 34-2).,198,198,100.0
+ward_vacancy.csv,dilapidated_share_of_vacant_pct,"vacant_dilapidated_2023 / vacant_dwellings_2023 x 100, computed by us.",198,198,100.0
+ward_vacancy.csv,vacant_detached_house_2023,Vacant detached houses (table 34-2).,198,198,100.0
+ward_vacancy.csv,vacant_dwellings_2018,"Vacant dwellings, 2018 Housing and Land Survey, same area code.",198,198,100.0
+ward_vacancy.csv,vacant_change_2018_to_2023,"vacant_dwellings_2023 - vacant_dwellings_2018, computed by us. Area boundaries as published each year.",198,198,100.0
+ward_vacancy.csv,not_applicable_fields,"Semicolon list of fields that were '-' (not applicable) in the source; those fields are empty, never zero-filled.",198,14,7.07
+ward_vacancy.csv,pref_closed_schools_total_fy2004_2023,Schools closed FY2004-FY2023 in this prefecture (MEXT). PREFECTURE grain only - repeated on each municipality row.,198,198,100.0
+ward_vacancy.csv,pref_closed_schools_elementary,Of which elementary schools (prefecture grain).,198,198,100.0
+ward_vacancy.csv,pref_closed_schools_middle,Of which middle schools (prefecture grain).,198,198,100.0
+ward_vacancy.csv,pref_closed_schools_high_and_others,Of which high schools and others (prefecture grain).,198,198,100.0
+ward_vacancy.csv,parent_area_code,Designated city / Tokyo special-wards aggregate this ward belongs to.,198,198,100.0
+ward_vacancy.csv,parent_area_name_ja,Parent area name in Japanese.,198,198,100.0
+prefecture_vacancy_joined.csv,prefecture_code,2-digit prefecture code.,47,47,100.0
+prefecture_vacancy_joined.csv,prefecture_name_en,Prefecture name in English.,47,47,100.0
+prefecture_vacancy_joined.csv,prefecture_name_ja,Prefecture name in Japanese (source).,47,47,100.0
+prefecture_vacancy_joined.csv,dwellings_total_2023,"Total dwellings, 2023 Housing and Land Survey (estimate, rounded to 10; designated cities to 100).",47,47,100.0
+prefecture_vacancy_joined.csv,vacant_dwellings_2023,"Vacant dwellings (akiya), 2023.",47,47,100.0
+prefecture_vacancy_joined.csv,vacancy_rate_pct_2023,"vacant_dwellings_2023 / dwellings_total_2023 x 100, computed by us.",47,47,100.0
+prefecture_vacancy_joined.csv,vacant_other_no_use_2023,"Vacant dwellings excluding for-rent, for-sale and second homes (the 'other' category).",47,47,100.0
+prefecture_vacancy_joined.csv,vacant_for_rent_2023,"Vacant dwellings offered for rent. Empty = not applicable in source ('-'), see not_applicable_fields.",47,47,100.0
+prefecture_vacancy_joined.csv,vacant_for_sale_2023,Vacant dwellings offered for sale. Empty = not applicable in source.,47,47,100.0
+prefecture_vacancy_joined.csv,vacant_second_home_2023,Second homes / occasional-use dwellings. Empty = not applicable in source.,47,47,100.0
+prefecture_vacancy_joined.csv,vacant_dilapidated_2023,Vacant dwellings assessed dilapidated or damaged (table 34-2).,47,47,100.0
+prefecture_vacancy_joined.csv,vacant_detached_house_2023,Vacant detached houses (table 34-2).,47,47,100.0
+prefecture_vacancy_joined.csv,vacant_dwellings_2018,"Vacant dwellings, 2018 Housing and Land Survey, same area code.",47,47,100.0
+prefecture_vacancy_joined.csv,vacant_change_2018_to_2023,"vacant_dwellings_2023 - vacant_dwellings_2018, computed by us. Area boundaries as published each year.",47,47,100.0
+prefecture_vacancy_joined.csv,michinoeki_station_count,"Michi-no-Eki roadside stations located in this area (MLIT list, joined by municipality code).",47,47,100.0
+prefecture_vacancy_joined.csv,closed_schools_total_fy2004_2023,Schools closed FY2004-FY2023 in this prefecture (MEXT).,47,47,100.0
+prefecture_vacancy_joined.csv,closed_schools_elementary,Of which elementary schools.,47,47,100.0
+prefecture_vacancy_joined.csv,closed_schools_middle,Of which middle schools.,47,47,100.0
+prefecture_vacancy_joined.csv,closed_schools_high_and_others,Of which high schools and others.,47,47,100.0
+michinoeki_stations.csv,prefecture_code,2-digit prefecture code.,1234,1234,100.0
+michinoeki_stations.csv,prefecture_name_en,Prefecture name in English.,1234,1234,100.0
+michinoeki_stations.csv,prefecture_name_ja,Prefecture name in Japanese (source).,1234,1234,100.0
+michinoeki_stations.csv,station_name_ja,Michi-no-Eki station name in Japanese (source).,1234,1234,100.0
+michinoeki_stations.csv,registration_round,MLIT registration round (1-65).,1234,1234,100.0
+michinoeki_stations.csv,registration_year_month,"Registration year-month, converted from Japanese era notation to YYYY-MM.",1234,1234,100.0
+michinoeki_stations.csv,location_ja,"Municipality as listed by MLIT, in Japanese.",1234,1234,100.0
+michinoeki_stations.csv,municipality_code,5-digit standard area code of the station's municipality (MIC master). Two codes separated by ';' for the one station spanning two municipalities; empty for the one station listed by prefecture only.,1234,1233,99.92
+michinoeki_stations.csv,municipality_match_status,matched / spans_two_municipalities / prefecture_only_in_source.,1234,1234,100.0
+michinoeki_stations.csv,housing_area_code,Area code in municipality_vacancy_joined.csv if the station's municipality is in that table; empty otherwise (small towns/villages below the survey's publication threshold).,1234,817,66.21
+michinoeki_stations.csv,in_housing_municipality_table,yes/no - whether housing_area_code is present.,1234,1234,100.0
+michinoeki_stations.csv,official_url,Station page URL as listed by MLIT (5 stations have none in the source).,1234,1229,99.59
+vacancy_breakdown_long.csv,area_code,5-digit standard area code (MIC). Join key across tables.,26943,26943,100.0
+vacancy_breakdown_long.csv,area_name_ja,Area name in Japanese (source).,26943,26943,100.0
+vacancy_breakdown_long.csv,area_name_en,"Area name in English (official 2018 Housing Survey table; 2 romanized supplements, see area_name_en_source).",26943,26943,100.0
+vacancy_breakdown_long.csv,area_level,designated_city_or_tokyo_special_wards / city / town_village_pop_ge_15000 / ward / prefecture / national.,26943,26943,100.0
+vacancy_breakdown_long.csv,dilapidation,total / dilapidated_or_damaged / not_dilapidated (table 34-2).,26943,26943,100.0
+vacancy_breakdown_long.csv,building_type,total / detached_house / row_house_apartment_other.,26943,26943,100.0
+vacancy_breakdown_long.csv,structure,total / wooden / non_wooden.,26943,26943,100.0
+vacancy_breakdown_long.csv,vacant_total,Vacant dwellings in this breakdown cell. Empty = not applicable in source.,26943,25674,95.29
+vacancy_breakdown_long.csv,vacant_other_no_use,Of which 'other' (excl. rent/sale/second home).,26943,24087,89.4
+vacancy_breakdown_long.csv,vacant_for_rent,Of which for rent.,26943,22010,81.69
+vacancy_breakdown_long.csv,vacant_for_sale,Of which for sale.,26943,14458,53.66
+vacancy_breakdown_long.csv,vacant_second_home,Of which second homes.,26943,13247,49.17
+vacancy_breakdown_long.csv,not_applicable_fields,"Semicolon list of fields that were '-' (not applicable) in the source; those fields are empty, never zero-filled.",26943,17040,63.24

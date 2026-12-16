@@ -1,0 +1,9 @@
+area_code,prefecture_code,prefecture_name_en,prefecture_name_ja,area_name_ja,area_name_en,area_name_en_source,area_level,dwellings_total_2023,vacant_dwellings_2023,vacancy_rate_pct_2023,vacant_other_no_use_2023,vacant_for_rent_2023,vacant_for_sale_2023,vacant_second_home_2023,vacant_dilapidated_2023,dilapidated_share_of_vacant_pct,vacant_detached_house_2023,vacant_dwellings_2018,vacant_change_2018_to_2023,not_applicable_fields,michinoeki_station_count,michinoeki_station_names_ja,pref_closed_schools_total_fy2004_2023,pref_closed_schools_elementary,pref_closed_schools_middle,pref_closed_schools_high_and_others
+31201,31,Tottori,鳥取県,鳥取市,Tottori-shi,official_2018_table,city,91180,12610,13.83,7020,5070,210,310,1910,15.15,5960,13630,-1020,,3,神話の里　白うさぎ;清流茶屋　かわはら;西いなば 気楽里,105,83,13,9
+31202,31,Tottori,鳥取県,米子市,Yonago-shi,official_2018_table,city,74160,12080,16.29,5720,5920,260,180,2350,19.45,5280,11770,310,,0,,105,83,13,9
+31203,31,Tottori,鳥取県,倉吉市,Kurayoshi-shi,official_2018_table,city,20770,3240,15.6,1900,1170,30,150,440,13.58,1880,3590,-350,,1,犬挟,105,83,13,9
+31204,31,Tottori,鳥取県,境港市,Sakaiminato-shi,official_2018_table,city,15650,2580,16.49,1760,700,80,40,420,16.28,1680,2580,0,,0,,105,83,13,9
+31329,31,Tottori,鳥取県,八頭町,Yazu-cho,official_2018_table,town_village_pop_ge_15000,6390,1170,18.31,1030,120,,20,300,25.64,1020,870,300,sale,1,はっとう,105,83,13,9
+31370,31,Tottori,鳥取県,湯梨浜町,Yurihama-cho,official_2018_table,town_village_pop_ge_15000,6760,1090,16.12,860,170,60,,440,40.37,870,870,220,second,2,はわい;燕趙園,105,83,13,9
+31371,31,Tottori,鳥取県,琴浦町,Kotoura-cho,official_2018_table,town_village_pop_ge_15000,7190,1390,19.33,1200,160,10,10,340,24.46,1180,1140,250,,2,ポート赤碕;琴の浦,105,83,13,9
+31386,31,Tottori,鳥取県,大山町,Daisen-cho,official_2018_table,town_village_pop_ge_15000,7040,1400,19.89,860,50,420,70,10,0.71,980,570,830,,1,大山恵みの里,105,83,13,9
